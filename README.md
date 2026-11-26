@@ -6,7 +6,7 @@ The year is 2052. You are the commander of **Aphrodite 3**, a mission of the fic
 
 The game mixes a **visual novel** (dialogues, characters and decisions) with a **resource-management system inspired by *60 Seconds!***.
 
-🎬 **Gameplay demo:** [`MissionControl_gameplay_demo.mp4`](MissionControl_gameplay_demo.mp4) (20 seconds)
+🎬 **Gameplay demo:** [`Demo.mp4`] (42 seconds)
 
 ---
 
