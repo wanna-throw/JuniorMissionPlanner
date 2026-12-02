@@ -6,7 +6,19 @@ The year is 2052. You are the commander of **Aphrodite 3**, a mission of the fic
 
 The game mixes a **visual novel** (dialogues, characters and decisions) with a **resource-management system inspired by *60 Seconds!***.
 
-🎬 **Gameplay demo:** [`Demo.mp4`] (42 seconds)
+## 🎬 Gameplay demo
+
+<p align="center">
+  <a href="MissionControl_gameplay_demo.mp4">
+    <img src="media/demo-poster.jpg" alt="Watch the MISSION CONTROL – Aphrodite 3 gameplay demo" width="820">
+  </a>
+</p>
+
+<p align="center">
+  <a href="MissionControl_gameplay_demo.mp4"><b>▶ Watch the gameplay demo</b></a> · 29 seconds · 1080p
+  <br>
+  <sub>Resource management · Interact with your team · Solve emergencies</sub>
+</p>
 
 ---
 
@@ -78,7 +90,8 @@ Sources: [MOXIE](https://science.nasa.gov/mission/mars-2020-perseverance/moxie/)
 ```
 JuniorMissionPlanner/
 ├── README.md                          ← this file
-├── MissionControl_gameplay_demo.mp4   ← 20-second gameplay demo
+├── MissionControl_gameplay_demo.mp4   ← 29-second gameplay demo
+├── media/demo-poster.jpg              ← video thumbnail for this README
 └── mission control/                   ← the Ren'Py project (open it with the Ren'Py launcher)
     └── game/
         ├── script.rpy                 ← entry point (label start)
